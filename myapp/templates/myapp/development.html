@@ -1,0 +1,63 @@
+{% extends 'myapp/base.html' %}
+
+{% block content %}
+<style>
+    .development-section {
+        max-width: 800px;
+        margin: auto;
+        padding: 20px;
+        background-color: #f9f9f9;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+    .development-section h1 {
+        color: #333;
+        margin-bottom: 20px;
+    }
+    .development-section p {
+        color: #555;
+        line-height: 1.6;
+        margin-bottom: 15px;
+    }
+    .developments {
+        margin-top: 20px;
+    }
+    .developments ul {
+        list-style-type: disc;
+        padding-left: 20px;
+    }
+    .developments ul li {
+        margin-bottom: 10px;
+    }
+    .developments ul li a {
+        color: #007BFF;
+        text-decoration: none;
+    }
+    .developments ul li a:hover {
+        text-decoration: underline;
+    }
+    .development-section .note {
+        font-style: italic;
+        color: #777;
+        margin-top: 20px;
+    }
+</style>
+<div class="development-section">
+    <h1>Development Services</h1>
+    <p>Our development services are designed to help businesses create robust, scalable, and efficient software solutions. We specialize in a variety of development areas to meet your unique needs.</p>
+    
+    <div class="developments">
+        <h3>Our Development Services Include:</h3>
+        <ul>
+            <li>Web Development - Building responsive and dynamic websites tailored to your business.</li>
+            <li>Mobile App Development - Creating user-friendly mobile applications for iOS and Android platforms.</li>
+            <li>E-commerce Solutions - Developing secure and scalable online stores to boost your sales.</li>
+            <li>Custom Software Development - Crafting bespoke software solutions to streamline your operations.</li>
+            <li>API Development & Integration - Designing and integrating APIs to enhance your system's functionality.</li>
+            <li>Cloud Solutions - Implementing cloud-based applications for improved accessibility and scalability.</li>
+        </ul>
+    </div>
+
+    <p class="note">Note: The above services can be customized based on your specific requirements. Contact us to discuss how we can assist you in achieving your development goals!</p>
+</div>
+{% endblock %}

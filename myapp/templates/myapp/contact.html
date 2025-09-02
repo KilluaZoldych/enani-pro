@@ -1,0 +1,45 @@
+{% extends 'myapp/base.html' %}
+
+{% block content %}
+<div class="contact-section">
+    <h1>Contact Us</h1>
+    <p>If you have any questions, need further information, or would like to discuss how we can assist your business, please don't hesitate to reach out to us. We are here to help!</p>
+
+    <div class="contact-info">
+        <p><strong>Email:</strong> <a href="mailto:enani2012.u@gmail.com">enani2012.u@gmail.com</a></p>
+        <p><strong>Phone:</strong> +44 123 456 7890</p>
+        <p><strong>WhatsApp:</strong> <a href="https://wa.me/1234567890" rel="noopener" target="_blank">Chat with us</a></p>
+        <p><strong>Fax:</strong> 0123 456 7899</p>
+        <p><strong>Address:</strong> 123 Main St, City, Country</p>
+        <p><strong>Business Hours:</strong> Mon-Fri, 9am - 6pm</p>
+    </div>
+
+    <div class="social-media">
+        <p><strong>Follow us:</strong></p>
+        <a href="https://facebook.com/yourcompany" rel="noopener" target="_blank">Facebook</a>
+        <a href="https://twitter.com/yourcompany" rel="noopener" target="_blank">Twitter</a>
+        <a href="https://linkedin.com/company/yourcompany" rel="noopener" target="_blank">LinkedIn</a>
+        <a href="https://instagram.com/yourcompany" rel="noopener" target="_blank">Instagram</a>
+    </div>
+
+    <div class="live-chat">
+        <p><strong>Live Chat:</strong> Available on the bottom-right of the page (Mon–Fri, 9am–6pm)</p>
+    </div>
+
+    <div class="contact-form">
+        <h3>Send us a message</h3>
+        <form method="POST">
+            {% csrf_token %}
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+
+    <div class="contact-information">
+        <p>We look forward to hearing from you and exploring how we can support your business needs!</p>
+        <p>We are here to help with all your needs — your problems are our problems. Call us when necessary.</p>
+    </div>
+</div>
+{% endblock %}

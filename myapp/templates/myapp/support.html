@@ -1,0 +1,47 @@
+{% extends 'myapp/base.html' %}
+
+{% block content %}
+<style>
+    .support-container {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 20px;
+        background-color: #f9f9f9;
+        border-radius: 8px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+    .support-container h1 {
+        text-align: center;
+        color: #333;
+    }
+    .support-container p {
+        font-size: 16px;
+        line-height: 1.6;
+        color: #555;
+    }
+    .support-container ul.social {
+        list-style-type: none;
+        padding: 0;
+    }
+    .support-container ul.social li {
+        margin-bottom: 10px;
+    }
+    .support-container ul.social li strong {
+        color: #333;
+    }
+    .social li {
+        margin-bottom: 10px;
+    }
+</style>
+<div class="support-container">
+    <h1>Support Us</h1>
+    <p>Your support helps us continue our mission. Here are some ways you can contribute:</p>
+    <ul class="social">
+        <li><strong>Donate:</strong> Consider making a one-time or recurring donation to help fund our projects.</li>
+        <li><strong>Volunteer:</strong> Join our team of volunteers and help us with various tasks and events.</li>
+        <li><strong>Spread the Word:</strong> Share our mission with your friends and family on social media.</li>
+        <li><strong>Attend Events:</strong> Participate in our fundraising events and community activities.</li>
+    </ul>
+    <p>Thank you for your support!</p>
+</div>
+{% endblock %}
